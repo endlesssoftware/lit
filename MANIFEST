@@ -30,7 +30,7 @@ LICENSE.md
 Makefile.PL
 MANIFEST
 MANIFEST.SKIP
-README
+README.md
 t/00-load.t
 t/10-compat.t
 t/20-boolexpr.t

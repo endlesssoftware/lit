@@ -1,10 +1,12 @@
 Lit - a portable Perl reimplementation of LLVM's lit and FileCheck
 =================================================================
 
+[![Buildbot](https://dev.es.solutions/plugins/badges/lit.svg)](https://github.com/endlesssoftware/lit/commits/main)
+
 Two test-suite tools modelled on LLVM's lit (the LLVM Integrated Tester)
 and FileCheck, written in pure Perl with no non-core dependencies, for
-hosts where the Python originals cannot run.  Everything works on OpenVMS
-- VAX, Alpha, I64 and x86-64 - as well as Tru64 and Linux.
+hosts where the Python originals cannot run.  Everything works on OpenVMS -
+VAX, Alpha, I64 and x86-64 - as well as Tru64 and Linux.
 
 
 Installing
