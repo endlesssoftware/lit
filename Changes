@@ -1,5 +1,10 @@
 Revision history for Perl distribution Lit
 
+1.05  2026-12-17
+      - FileCheck: no longer runs out of memory on Perl 5.8.0, where @-
+        can be left with a garbage length after an earlier match.
+      - Tested on HP-UX 11.00 (Perl 5.8.0).
+
 1.04  2026-11-28
       - OpenVMS: names read from a volume that does not keep case (ODS-2,
         and every VAX disk) are lowercased, so test names and results are

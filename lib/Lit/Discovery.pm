@@ -18,7 +18,7 @@ use Lit::Config ();
 use Lit::Test ();
 
 use vars qw($VERSION);
-$VERSION = '1.04';
+$VERSION = '1.05';
 
 sub find_tests {
     my ($paths, $lit) = @_;

@@ -6,7 +6,7 @@ use warnings;
 require 5.006;
 
 use vars qw($VERSION);
-$VERSION = '1.04';
+$VERSION = '1.05';
 
 1;
 
@@ -69,7 +69,7 @@ included, where it also restores file attributes recorded by VMS Zip.
 
 On Unix, Linux and Tru64:
 
-    unzip Lit-1.04.zip
+    unzip Lit-1.05.zip
     perl Makefile.PL
     make
     make test

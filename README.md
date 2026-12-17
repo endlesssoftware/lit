@@ -12,7 +12,7 @@ VAX, Alpha, I64 and x86-64 - as well as Tru64 and Linux.
 Installing
 ----------
 
-    unzip Lit-1.04.zip
+    unzip Lit-1.05.zip
     perl Makefile.PL
     make
     make test

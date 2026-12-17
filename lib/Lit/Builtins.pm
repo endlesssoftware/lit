@@ -28,7 +28,7 @@ require 5.006;
 use Lit::Compat ();
 
 use vars qw($VERSION);
-$VERSION = '1.04';
+$VERSION = '1.05';
 
 my %BUILTIN;
 
