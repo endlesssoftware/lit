@@ -419,8 +419,11 @@ sub _search {
     return () if $from > $len;
     pos($$bufref) = $from;
     if ($$bufref =~ /$qr/g) {
-        my @s = @-;
-        my @e = @+;
+        # Sized by $#+ (the pattern's group count): Perl 5.8.0 can leave a
+        # garbage $#- after an earlier match, and copying @- then runs out
+        # of memory.
+        my @s = map { $-[$_] } 0 .. $#+;
+        my @e = map { $+[$_] } 0 .. $#+;
         pos($$bufref) = undef;
         return (\@s, \@e);
     }
